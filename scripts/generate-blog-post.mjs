@@ -26,7 +26,7 @@ if (!GITHUB_TOKEN) {
 }
 
 const MODEL = "gpt-4o";
-const API_URL = "https://models.inference.ai.azure.com/chat/completions";
+const API_URL = "https://models.github.ai/inference/chat/completions";
 
 // ---------------------------------------------------------------------------
 // Topic selection
